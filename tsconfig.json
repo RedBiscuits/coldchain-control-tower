@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ESNext", "DOM"],
+    "outDir": "./dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true
+  },
+  "include": [
+    "services/fleet-dispatch/**/*.ts",
+    "services/zatca-tax/**/*.ts",
+    "services/wallet-ledger/**/*.ts",
+    "services/city-sim-core/**/*.ts",
+    "apps/**/*.ts"
+  ],
+  "exclude": ["node_modules", "dist", "services/invitation-service"]
+}
